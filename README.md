@@ -7,7 +7,7 @@ I study at both at the same time. Before that I did a diploma in civil engineeri
 
 <!-- LINKS:START -->
 <p>Open to software, AI, data science and research roles.</p>
-<p><a href="https://www.kaggle.com/siddharthsahu42">Kaggle</a></p>
+<p><a href="https://www.linkedin.com/in/siddharth-sahu-b758a7416/">LinkedIn</a> &nbsp;&nbsp; <a href="https://www.kaggle.com/siddharthsahu42">Kaggle</a></p>
 <!-- LINKS:END -->
 
 ## Selected work

@@ -1,0 +1,872 @@
+{
+"22f3002567/DL-22f3002567-notebook-t12026": {
+"about": "Work for the **Messy Mashup** Kaggle competition of the Deep Learning and Generative AI project (IIT Madras BS, January 2026 term): name the genre of noisy music mashups, 10 genres, scored by macro F1. **What this notebook covers:** the data study and the augmentation pipeline. It does not contain trained genre classifiers. ## The problem found in the data | | Training data | Test data | |---|---|---| | Content | clean stems: bass, drums, vocals, other | mixed songs with noise | | Sample rate | 44,100 Hz | 22,050 Hz | A model trained directly on clean stems would meet very different audio at test time. ## The answer: make training audio look like test audio ## Also inside - Class balance: 100 songs for each of the 10 genres. - Mel-spectrograms compared across genres. - Loudness (RMS) of training and test audio compared, and a check for silent stems. --- ## Models | Model | Type | Expected F1 | |-------|------|-------------| | XGBoost | Classical ML on MFCCs | ~0.60 | | CNN (scratch) | Mel-spectrogram CNN | ~0.72 | | AST fine-tune | HuggingFace Transformer | ~0.85 | ## Strategy Train/test gap: stems (clean, 44100Hz) vs mashups (noisy, 22050Hz). Solution: augmentation pipeline - cross-song stem mixing + ESC-50 noise injection. ## W&B Project Project: `22f3002567-t12026` ## Kaggle Notebook https://www.kaggle.com/code/siddharthsahu42/dl-22f3002567-notebook-t12026 --- ## Run it Open `DL_22f3002567_kaggle_notebook.ipynb` on Kaggle and attach the competition data and ESC-50. --- **S",
+"intro": "Work for the Messy Mashup Kaggle competition of the Deep Learning and Generative AI project (IIT Madras BS, January 2026 term): name the genre of noisy music...",
+"nouns": [],
+"sketch": [
+"b98ac56a17"
+],
+"skills": {
+"Audio": {
+"note": "",
+"path": "DL_22f3002567_kaggle_notebook.ipynb",
+"score": 66
+},
+"Charts": {
+"note": "",
+"path": "DL_22f3002567_kaggle_notebook.ipynb",
+"score": 64
+},
+"Experiment tracking": {
+"note": "",
+"path": "DL_22f3002567_kaggle_notebook.ipynb",
+"score": 15
+},
+"Python": {
+"note": "",
+"path": "DL_22f3002567_kaggle_notebook.ipynb",
+"score": 46.0
+},
+"pandas, NumPy": {
+"note": "",
+"path": "DL_22f3002567_kaggle_notebook.ipynb",
+"score": 196
+}
+},
+"stamp": [
+"2026-12-31T10:56:36Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/HMS": {
+"about": "![Python ![Flask ![SQLite ![Bootstrap [What it does \u00b7 [Screens \u00b7 [Run it \u00b7 [How it is built \u00b7 [Known limits A web app that runs the daily work of a small hospital: doctors, patients, appointments and treatment records. I built it for the **Modern Application Development I** project in the IIT Madras BS programme. ## What it does | Admin | Doctor | Patient | |---|---|---| | Sees totals and two charts | Sees today's and this week's appointments | Registers and edits their profile | | Adds, edits and deactivates doctors | Completes a visit with diagnosis, prescription and notes | Finds doctors by name or department | | Searches patients | Cancels appointments | Books and cancels appointments | | Filters appointments by status | Reads a patient's past visits and adds time slots | Reads their treatment history | ## Screens | Home | Admin dashboard | |---|---| | ![Home page | ![Admin dashboard | | **Manage doctors** | **Doctor dashboard** | | ![Doctor list | ![Doctor dashboard | | **Patient dashboard** | **Book an appointment** | | ![Patient dashboard | ![Booking form | More: charts and treatment history ![Charts ![Treatment history *All names and numbers in these screenshots are made up.* ## Run it Open . **Admin login** (for local use only) | Email | Password | |---|---| | `siddharth@gmail.com` | `Siddharth@123` | Add a doctor from the admin panel, then register as a patient in another browser window. ## How it is built **Flask** serves pages made with **Jinja2** and **Bootstrap*",
+"intro": "A web app that runs the daily work of a small hospital: doctors, patients, appointments and treatment records. I built it for the Modern Application Development I...",
+"nouns": [
+"User",
+"Admins",
+"Dept",
+"Doctors",
+"Patients",
+"D Availablity",
+"Appointmentss",
+"Tretments"
+],
+"sketch": [
+"0ce8caf6db",
+"12192b395c",
+"15b6906be6",
+"1a9a4bad5b",
+"2ce432cbb1",
+"2da89cd8bc",
+"38656e259c",
+"3bc86e2e3f",
+"3c674d9113",
+"3dbd9db437",
+"3f7dc85b6e",
+"44d2229225",
+"4669dcce17",
+"5f51cfa627",
+"5f579da15e",
+"64fbb25af5",
+"65f6d1c0b1",
+"676dc60029",
+"78f46d6011",
+"9d0add38af",
+"a3a5b6fff1",
+"a4922bc025",
+"aaba449c33",
+"bc92189c76",
+"c3f7868c98",
+"c667f7a7e0"
+],
+"skills": {
+"Charts": {
+"note": "",
+"path": "app.py",
+"score": 30
+},
+"Databases, SQLAlchemy": {
+"note": "7 tables",
+"path": "models.py",
+"score": 165
+},
+"Flask": {
+"note": "24 routes",
+"path": "app.py",
+"score": 130
+},
+"HTML and CSS": {
+"note": "",
+"path": "",
+"score": 204.1
+},
+"Login and user roles": {
+"note": "",
+"path": "app.py",
+"score": 99
+},
+"Python": {
+"note": "",
+"path": "app.py",
+"score": 75.0
+}
+},
+"stamp": [
+"2026-12-31T11:20:25Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/IERT-OS": {
+"about": "",
+"intro": "",
+"nouns": [
+"users",
+"accounts",
+"sessions",
+"verificationTokens",
+"roles",
+"user roles",
+"api keys",
+"profiles",
+"achievements",
+"mentorship pairs",
+"system pages",
+"departments",
+"events",
+"rsvps",
+"sponsors",
+"budgets",
+"transactions",
+"bounties",
+"interview experiences",
+"resources",
+"resource embeddings",
+"audit logs",
+"hardware inventory",
+"hardware checkouts"
+],
+"sketch": [
+"077129cc6b",
+"36b0fbca7a",
+"44d5bed565",
+"621c92ed66",
+"66fa652b31",
+"719cb0fc3f",
+"8e7083e728",
+"8f8be689e9",
+"99e62ab5ef",
+"9f6b304f5b",
+"f72573f2de",
+"fdf09f4f9a"
+],
+"skills": {
+"Google and OAuth sign-in": {
+"note": "",
+"path": "src/auth.ts",
+"score": 10
+},
+"Login and user roles": {
+"note": "",
+"path": "src/db/schema.ts",
+"score": 4
+},
+"Next.js": {
+"note": "3 pages",
+"path": "src/app/page.tsx",
+"score": 10
+},
+"PostgreSQL, Supabase": {
+"note": "",
+"path": "src/db/index.ts",
+"score": 4
+},
+"Prisma, Drizzle": {
+"note": "24 tables",
+"path": "src/db/schema.ts",
+"score": 126
+},
+"React": {
+"note": "5 component files",
+"path": "src/app/page.tsx",
+"score": 15
+},
+"Tailwind CSS": {
+"note": "",
+"path": "src/app/dashboard/treasury/page.tsx",
+"score": 223.3
+},
+"TypeScript": {
+"note": "",
+"path": "src/db/schema.ts",
+"score": 66.6
+}
+},
+"stamp": [
+"2026-06-20T17:59:38Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/PlaceIITM": {
+"about": "A campus placement portal with three kinds of users: **admin**, **company** and **student**. Built for the Modern Application Development I project (IIT Madras BS). This is version 1, with server-rendered pages. The later version with a Vue front end is [PlaceIITM-v2 . ## How a placement happens ## Features | Admin | Company | Student | |---|---|---| | Approve or reject companies and drives | Register and keep a profile | Register and build a profile | | Blacklist and edit accounts | Create, edit and close drives | Upload a PDF resume | | See all applications and charts | Change the status of applicants | Apply and follow applications | ## Screens | Home | Admin dashboard | |---|---| | ![Home | ![Admin | | **Companies** | **Student dashboard** | | ![Companies | ![Student | *All names in the screenshots are made up.* ## Run it Open . For local use, the admin account is `siddharth@placeiitm.ac.in` with `Siddharth@300`. Choose **Admin** on the login page. ## Built with Flask, SQLAlchemy, SQLite, Flask-Login, Jinja2, Bootstrap 5 and Matplotlib. Passwords are stored as salted PBKDF2 hashes. A database rule lets a student apply to a drive only once. Uploads are limited to PDF files of 5 MB. The project report is in `Placement Portal System.pdf`. ## Known limits A course project for local use: no CSRF protection, and the secret key and debug mode are development settings. --- **Siddharth Sahu** \u00b7 [GitHub",
+"intro": "A campus placement portal with three kinds of users: admin, company and student. Built for the Modern Application Development I project (IIT Madras BS).",
+"nouns": [
+"User",
+"Company",
+"Student",
+"PlacementDrive",
+"Application"
+],
+"sketch": [
+"06ac37c7cd",
+"06b4da8d13",
+"081dcf1b39",
+"0857677fb2",
+"08a9cd5efb",
+"0b32c42542",
+"1b28ea55ca",
+"1f51394114",
+"296a8a74e0",
+"3cd0333cbf",
+"5050ad0899",
+"53441b2c4c",
+"6b84d43f56",
+"7d58fc166e",
+"873f92450a",
+"8c790e95d7",
+"97dfb55ea7",
+"a0d96e0082",
+"a5e32a1677",
+"a7dde7c81c",
+"b67b6532c2",
+"bdcef5580d",
+"c27cea1655",
+"d7607b2eb5",
+"e394c1c37a",
+"fe2a895e93",
+"ff63dc5e82"
+],
+"skills": {
+"Charts": {
+"note": "",
+"path": "app.py",
+"score": 16
+},
+"Databases, SQLAlchemy": {
+"note": "4 tables",
+"path": "models.py",
+"score": 152
+},
+"Flask": {
+"note": "38 routes",
+"path": "app.py",
+"score": 200
+},
+"HTML and CSS": {
+"note": "",
+"path": "",
+"score": 253.8
+},
+"Login and user roles": {
+"note": "",
+"path": "app.py",
+"score": 149
+},
+"Python": {
+"note": "",
+"path": "app.py",
+"score": 100.9
+}
+},
+"stamp": [
+"2026-12-30T20:36:29Z",
+"aa167120a5",
+[
+"bootstrap",
+"flask",
+"flask-api",
+"flask-backend",
+"flask-sqlalchemy",
+"html5",
+"iit-madras",
+"jinja2",
+"placement-portal",
+"python3",
+"sqlalchemy",
+"sqlite"
+]
+]
+},
+"22f3002567/PlaceIITM-v2": {
+"about": "A campus placement portal with three roles, one API and background jobs. Companies post drives, students apply, and the placement cell approves and tracks everything. Demo \u00b7 Architecture \u00b7 Problems solved \u00b7 Run it \u00b7 API ## See it work | Student | Company | Placement cell (admin) | |---|---|---| | Builds a profile and uploads a PDF resume | Registers and waits for approval | Approves or rejects companies and drives | | Searches open drives and applies | Posts drives with CGPA, branch and degree rules | Edits, blacklists or removes accounts | | Follows each application step by step | Reviews applicants, sets interviews, adds notes | Watches the live dashboard and reports | | Exports the full history as a CSV file | Closes a drive when hiring is done | Gets a placement report on the 1st of every month | More screenshots | Student | Company and admin | |---|---| | ![Student dashboard | ![Company dashboard | | ![Browse drives | ![Applicants | | ![Application tracker | ![Reports | All names and companies in these pictures are invented. ## How it fits together Slow work never blocks a page. When a student asks for a CSV, the API answers at once and Celery does the rest: Database design (6 tables) A unique rule on `(student_id, drive_id)` means the database itself refuses a second application. ## Problems I had to solve **Search returned the wrong drives.** The page was cached under one key, so every search got the same saved answer. Now only the plain list is cached, and searches al",
+"intro": "A campus placement portal with three roles, one API and background jobs. Companies post drives, students apply, and the placement cell approves and tracks everything.",
+"nouns": [
+"ContextTask",
+"Config",
+"Role",
+"CompanyStatus",
+"DriveStatus",
+"AppStatus",
+"ExportStatus",
+"User",
+"Company",
+"Student",
+"PlacementDrive",
+"Application",
+"ExportJob"
+],
+"sketch": [
+"05e5a3a138",
+"09b4511a4c",
+"14629c3885",
+"2a138c77fa",
+"2b3bff2a99",
+"2c04b56f74",
+"43458fd7c7",
+"455f366986",
+"49d9627dc5",
+"6206c4d70c",
+"64aaa53afa",
+"6ae3e8ee08",
+"6e2f56513d",
+"7efaf0f7b6",
+"815c68f790",
+"862d870d3a",
+"8a43a97449",
+"8d315ad026",
+"8f05d446d6",
+"9887943af4",
+"99003bbfa5",
+"9fcbf53de6",
+"a73b932b92",
+"b66dcda716",
+"d8911fe988",
+"e07e6832f4",
+"e8d42dbad6",
+"f9bd730db3"
+],
+"skills": {
+"Celery, background jobs": {
+"note": "3 jobs",
+"path": "tasks.py",
+"score": 24
+},
+"Databases, SQLAlchemy": {
+"note": "6 tables",
+"path": "models.py",
+"score": 189
+},
+"Email automation": {
+"note": "",
+"path": "tasks.py",
+"score": 10
+},
+"Flask": {
+"note": "48 routes",
+"path": "app.py",
+"score": 252
+},
+"HTML and CSS": {
+"note": "",
+"path": "static/css/style.css",
+"score": 39.2
+},
+"JWT": {
+"note": "",
+"path": "app.py",
+"score": 27
+},
+"JavaScript": {
+"note": "",
+"path": "static/js/views/admin/Dashboard.js",
+"score": 371.4
+},
+"Login and user roles": {
+"note": "",
+"path": "app.py",
+"score": 195
+},
+"Python": {
+"note": "",
+"path": "app.py",
+"score": 267.0
+},
+"REST APIs": {
+"note": "",
+"path": "app.py",
+"score": 6
+},
+"Redis, caching": {
+"note": "",
+"path": "app.py",
+"score": 12
+},
+"Vue": {
+"note": "",
+"path": "static/js/views/admin/Dashboard.js",
+"score": 130
+}
+},
+"stamp": [
+"2026-12-31T19:10:23Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/Vehicle_Parking_App_Mad1_Bootcamp_Project": {
+"about": "A web app for managing parking lots. An admin creates lots and their spots; users book a spot and check out, and the price is worked out from the time parked. Built in the MAD-1 bootcamp of the IIT Madras BS programme. ## Features | Admin | User | |---|---| | Add, edit and delete lots; spots are created automatically | Register and log in | | Add, edit and delete single spots | Choose a lot and a free spot | | View reservations, search and see reports | Check out and see the cost | | A lot cannot be deleted while a spot is in use | See booking history | ## Screens | Manage lots | Book a spot | |---|---| | ![Lots | ![Book | *Sample data is made up.* ## Run it Open . For local use, the admin account is `Siddharth` with `sidd@123`. ## Built with Flask, SQLAlchemy, SQLite, Flask-Login, Flask-WTF, Jinja2, Bootstrap and Matplotlib. ## Known limits - The user dashboard fails once a parking lot exists, and the admin dashboard fails once a booking exists. Both pages use fields that the database models do not have. - This is a learning project for local use. ## Licence MIT. See `LICENSE`. --- **Siddharth Sahu** \u00b7 [GitHub",
+"intro": "A web app for managing parking lots. An admin creates lots and their spots; users book a spot and check out, and the price is worked out from the time parked. Built...",
+"nouns": [
+"RegisterForm",
+"LoginForm",
+"AddLotForm",
+"SpotForm",
+"BookingForm",
+"User",
+"ParkingLot",
+"ParkingSpot",
+"Reservation"
+],
+"sketch": [
+"1928c675c3",
+"21bf1131d3",
+"2e2743b3de",
+"33b292540a",
+"3b573afc42",
+"442330644f",
+"46e99030ad",
+"47f7400f35",
+"493ea7cfd8",
+"4c0199f7a8",
+"7309381e87",
+"87339379fe",
+"933e6ee2b5",
+"9598391784",
+"9b15db4e4e",
+"a0f4622215",
+"d32696460a",
+"e124d14b23",
+"e2d8941f61",
+"e5eb07535c"
+],
+"skills": {
+"Charts": {
+"note": "",
+"path": "app.py",
+"score": 34
+},
+"Databases, SQLAlchemy": {
+"note": "3 tables",
+"path": "models.py",
+"score": 90
+},
+"Flask": {
+"note": "24 routes",
+"path": "app.py",
+"score": 130
+},
+"HTML and CSS": {
+"note": "",
+"path": "",
+"score": 116.4
+},
+"Login and user roles": {
+"note": "",
+"path": "app.py",
+"score": 169
+},
+"Python": {
+"note": "",
+"path": "app.py",
+"score": 56.3
+}
+},
+"stamp": [
+"2026-12-30T20:51:26Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/aayam-drama-society": {
+"about": "# \ud83c\udfad Aayam :-: Dimensions Unfolding > *\"Aayam\" (\u0906\u092f\u093e\u092e) :- Sanskrit. Meaning: Dimension. Scope. Depth.* > > The official digital infrastructure of the IITM BS Degree Drama Society. > Deployed at [aayam.iitmbs.org --- ## The Paradigm Most platforms treat data as cargo. they ship it, they display it,they discard it. Aayam treats data as *performance*. Every fetch is a scene. Every render is a curtain rising. Every state transition is a character transformation. This repository is not a club website. It is a **Digital Proscenium** :- a full-stack architecture that refuses the false binary between logic and emotion, between engineering and art. It is the answer to a question most developers never think to ask: *what if the interface itself had a Rasa?* Built solo by the Secretary of Aayam, architected from first principles over multiple months of iteration. The commented code throughout this repository is not dead code. It is the **visible scar tissue of thought** :- a record of every philosophical decision made, reconsidered, and refined. To delete it would be to delete the process. The process is the proof. --- ## The Stack | Layer | Technology | Why | |---|---|---| | Framework | **Next.js 15** (App Router) | Hybrid SSR/SSG - profiles are pre-rendered for SEO permanence; interactions are client-side for cinematic fluidity | | Database + Auth | **Supabase** | Row Level Security (RLS) for data isolation; JWT authentication; real-time capabilities for live events | | Styling | **Tail",
+"intro": "Most platforms treat data as cargo. they ship it, they display it,they discard it.",
+"nouns": [],
+"sketch": [
+"0286cf50a8",
+"028c8e2524",
+"06df2524b1",
+"0744aa0046",
+"0b5c1a25c8",
+"0f12c4d14e",
+"0f881731c4",
+"140cb74516",
+"155c7e7c91",
+"15f5d9e194",
+"17bbe10801",
+"18abb8cb0d",
+"1936bedd5e",
+"1a60240d72",
+"1d96e42851",
+"1eccbb80b7",
+"1fd4aa35b4",
+"212e93665c",
+"21b264c1fb",
+"21fa90f24b",
+"22c5f20e52",
+"264a28a5e4",
+"2717213059",
+"28a66a3089",
+"29685396e0",
+"3129c0af31",
+"31c7469c3e",
+"36d610fd58",
+"3f001f3a7e",
+"403b807923",
+"43041fd835",
+"4373ee4cd6",
+"44953d9b5e",
+"4643fbd1a0",
+"4a03faba6d",
+"4c08d7f0b7",
+"4ce90f8866",
+"4da5800595",
+"4e3ed0ba20",
+"4e4ebefedc",
+"4eb305483b",
+"4f476955ac",
+"50fe0b3f59",
+"55603629b0",
+"592c4c648a",
+"5abdb3567d",
+"5e323f56d7",
+"5e96e875ac",
+"61f233856e",
+"61fc4be52a",
+"63abe405d2",
+"67a167e275",
+"68f431b00f",
+"6b15fe5a35",
+"6df07cf942",
+"75a595ac2d",
+"761e07e9d0",
+"7717ad6e69",
+"776f275773",
+"77c522c4da",
+"782334c803",
+"78533357ff",
+"78c500ee11",
+"7acbe071bc",
+"7d11a23907",
+"7dac3a7ed2",
+"8064ef30ac",
+"827386a4c8",
+"8369dd4b5c",
+"84772370e5",
+"86aa97f927",
+"8758c81216",
+"8861188c69",
+"88daf2e679",
+"8ae4b9c174",
+"8b3b7d386f",
+"8cda2db96b",
+"8d4eea2dc6",
+"8e4ff40858",
+"8fc1712039",
+"90298c4b37",
+"90b5c94a9c",
+"90fa16ab3e",
+"91156d78e3",
+"91c4301a14",
+"94051d883b",
+"94fdec4a82",
+"9972c3465b",
+"9ac2acb855",
+"9adeb50f09",
+"9bd5d32870",
+"9c17607335",
+"9c6c4a8dac",
+"9c7006deca",
+"9d7d088ef3",
+"9dc9584eca",
+"9e4864a0c2",
+"a142239c73",
+"a1b79c2402",
+"a3bf7e0297",
+"a42fa74cb9",
+"a4a55f03fe",
+"a9e245f1bd",
+"af8f7738bc",
+"af945b76fc",
+"b21ab272af",
+"b34dec07c4",
+"b4152ca050",
+"b44d1e6c0a",
+"b4b348bd99",
+"b936416ee7",
+"b97236e367",
+"bb8bf3e120",
+"bcfc7e83bb",
+"c350556ab2",
+"c3b698a00b",
+"c3e05580d9",
+"c95028c266",
+"cbe2ed36ac",
+"ccc2fadac5",
+"ce4d877666",
+"ce63b19935",
+"cecc310987",
+"cee25d4edc",
+"cfae161ea0",
+"d02bc199ff",
+"d1a6dc8272",
+"d3cc0d6a19",
+"d576439790",
+"d90f4a6ddb",
+"d915693951",
+"dc8dca75ad",
+"e10ce9c17a",
+"e2fb54ddda",
+"ecd2a0d220",
+"ed186695e0",
+"ed613fcef8",
+"ed84b0a104",
+"ed9ec3fd07",
+"ef1108adaa",
+"f6205df9f0",
+"f636de393f",
+"f706d03d11",
+"fbb1844afd",
+"fc394a0207"
+],
+"skills": {
+"Animation": {
+"note": "",
+"path": "",
+"score": 494
+},
+"Automated tests": {
+"note": "5 tests",
+"path": "tests/features.test.ts",
+"score": 18
+},
+"Google and OAuth sign-in": {
+"note": "",
+"path": "src/app/admin/actions.ts",
+"score": 3
+},
+"HTML and CSS": {
+"note": "",
+"path": "src/app/globals.css",
+"score": 10.2
+},
+"Login and user roles": {
+"note": "",
+"path": "",
+"score": 183
+},
+"Next.js": {
+"note": "19 pages",
+"path": "",
+"score": 130
+},
+"PostgreSQL, Supabase": {
+"note": "",
+"path": "",
+"score": 198
+},
+"React": {
+"note": "109 component files",
+"path": "",
+"score": 431
+},
+"Tailwind CSS": {
+"note": "",
+"path": "",
+"score": 3517.9
+},
+"TypeScript": {
+"note": "",
+"path": "",
+"score": 1070.8
+},
+"Web security": {
+"note": "",
+"path": "src/lib/security/rate-limit.ts",
+"score": 19
+}
+},
+"stamp": [
+"2026-12-31T17:51:21Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/dl-genai-project-26-t2": {
+"about": "My solution to the **Smart MCQ Solver Challenge**, the Kaggle competition of the Deep Learning and Generative AI project course (IIT Madras BS, term T2 2026). For each multiple-choice question the model ranks its three most likely answers out of five. The metric is **mAP@3**. ## Results | Model | Kind | Cross-validation mAP@3 | |---|---|---| | TF-IDF cosine similarity | built from scratch | 0.314 | | Word2Vec cosine similarity | built from scratch | 0.368 | | Bi-LSTM with attention | built from scratch | 0.407 | | all-MiniLM-L6-v2 | pretrained, not fine-tuned | 0.423 | | DeBERTa-v3-small | fine-tuned | 0.359 | | **Retrieval + weighted ensemble** | combined | **0.583** | **Leaderboard score of the submitted ensemble: 0.7415 mAP@3.** ## Why the leaderboard is higher than cross-validation The data study found that many test questions repeat training questions once phrases such as \"Pick the best answer\" are removed. Retrieval uses this. Cross-validation groups repeated questions into the same fold, so it measures how the models do on questions they have **not** seen. I report both, because the leaderboard score alone would overstate how well the models reason. ## Other things the study showed - The correct option tends to be longer than the others (correlation 0.25). - Some options differ by a single symbol, which bag-of-words models cannot see. - The Bi-LSTM reached almost perfect training accuracy and poor validation accuracy: clear overfitting. - The fine-tuned DeBERTa scored ",
+"intro": "My solution to the Smart MCQ Solver Challenge, the Kaggle competition of the Deep Learning and Generative AI project course (IIT Madras BS, term T2 2026). For each...",
+"nouns": [
+"BiLSTMAttention",
+"MCQDataset"
+],
+"sketch": [
+"7ba980a62a"
+],
+"skills": {
+"Charts": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 312
+},
+"Experiment tracking": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 142
+},
+"Fine-tuning, LoRA": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 30
+},
+"Hugging Face Transformers": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 40
+},
+"NLP": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 10
+},
+"PyTorch": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 146
+},
+"Python": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 454.1
+},
+"Statistics": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 40
+},
+"Vector search, embeddings": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 24
+},
+"pandas, NumPy": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 524
+},
+"scikit-learn": {
+"note": "",
+"path": "DL-22f3002567-notebook-t22026.ipynb",
+"score": 110
+}
+},
+"stamp": [
+"2026-12-31T10:36:14Z",
+"aa167120a5",
+[]
+]
+},
+"22f3002567/prepos": {
+"about": "",
+"intro": "",
+"nouns": [
+"User",
+"Account",
+"Session",
+"UserTrackEnrollment",
+"LearningTrack",
+"CurriculumVersion",
+"Subject",
+"SubjectDependency",
+"Module",
+"Topic",
+"TopicDependency",
+"Concept",
+"TopicConceptMap",
+"Teacher",
+"Playlist",
+"Lecture",
+"UserSubjectConfig",
+"UserTopicState",
+"UserLectureProgress",
+"Note",
+"StudyPlan",
+"DailyTask",
+"StudySession",
+"Question",
+"AlgorithmicMetadata",
+"CodingTestCase",
+"CodeSubmission",
+"QuestionConceptMap",
+"QuestionAttempt",
+"ErrorLog",
+"MockTest",
+"MockTestQuestion",
+"MockAttempt",
+"MockQuestionResponse",
+"AIConversation",
+"AIMessage"
+],
+"sketch": [
+"00b77f5546",
+"22d0ef81eb",
+"3291633bc0",
+"44d5bed565",
+"4767d13608",
+"559ca29e22",
+"573d578ff0",
+"5e47781fc1",
+"5fcbef6f8d",
+"9cd9e7e262",
+"9deca84286",
+"b4599965e1",
+"e1b0f1498e",
+"e825808a68",
+"eb393280c2",
+"f6da07a206",
+"f81fae9d42"
+],
+"skills": {
+"Next.js": {
+"note": "5 pages",
+"path": "src/app/subjects/[id]/page.tsx",
+"score": 18
+},
+"Prisma, Drizzle": {
+"note": "36 tables",
+"path": "prisma/schema.prisma",
+"score": 190
+},
+"React": {
+"note": "7 component files",
+"path": "src/components/interactive-pyq.tsx",
+"score": 23
+},
+"Tailwind CSS": {
+"note": "",
+"path": "src/app/dashboard/page.tsx",
+"score": 345.6
+},
+"TypeScript": {
+"note": "",
+"path": "",
+"score": 85.4
+}
+},
+"stamp": [
+"2026-11-12T18:35:06Z",
+"aa167120a5",
+[]
+]
+}
+}
