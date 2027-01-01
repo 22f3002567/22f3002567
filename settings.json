@@ -1,0 +1,100 @@
+{
+  "status": "Open to software, AI, data science and research roles.",
+  "links": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/siddharth-sahu-b758a7416/"
+    },
+    {
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/siddharthsahu42"
+    }
+  ],
+  "projects": {
+    "aayam-drama-society": {
+      "title": "Aayam",
+      "kind": "Theatre society website",
+      "text": "The official website of the IIT Madras BS drama society. I designed, built and secured it alone.",
+      "strong": "Live today",
+      "result": "on the society's own address.",
+      "link": "https://aayam.iitmbs.org"
+    },
+    "PlaceIITM-v2": {
+      "title": "PlaceIITM",
+      "kind": "Campus placement portal",
+      "text": "Students apply, companies shortlist, and the placement office approves, all in one place.",
+      "strong": "Runs by itself:",
+      "result": "at 8:00 every morning it reminds students about closing drives."
+    },
+    "dl-genai-project-26-t2": {
+      "title": "Smart MCQ Solver",
+      "kind": "AI that answers exam questions",
+      "text": "Language models that rank the three most likely answers to a science question.",
+      "strong": "I caught a flaw in the test.",
+      "result": "Every test question was also in the training data, so its 0.74 leaderboard score means little. Measured fairly, it is 0.42.",
+      "link": "https://huggingface.co/spaces/Siddharth42/smart-mcq-solver"
+    },
+    "TaintGuard-MCP": {
+      "title": "TaintGuard-MCP",
+      "kind": "Security for AI agents"
+    },
+    "PlaceIITM": {
+      "title": "PlaceIITM v1",
+      "kind": "Campus placement portal",
+      "text": "The first version of the placement portal, with separate areas for admin, companies and students."
+    },
+    "HMS": {
+      "title": "Hospital system",
+      "kind": "Hospital management",
+      "text": "A web app that runs the daily work of a small hospital: doctors, patients, appointments and treatment records."
+    },
+    "Vehicle_Parking_App_Mad1_Bootcamp_Project": {
+      "title": "ParkEasy",
+      "kind": "Parking management",
+      "text": "A parking app where users book a spot and the admin manages every parking lot."
+    },
+    "DL-22f3002567-notebook-t12026": {
+      "title": "Music genre study",
+      "kind": "Music data study",
+      "text": "A study of music data: why the training songs and the test songs did not match, and how to close that gap."
+    },
+    "prepos": {
+      "title": "PrepOS",
+      "kind": "Study planner",
+      "text": "A study planner that opens each subject only when its prerequisites are done, and brings back the questions you got wrong."
+    },
+    "IERT-OS": {
+      "title": "IERT-OS",
+      "kind": "College club management",
+      "text": "A web app for running college clubs: sign-in, members, roles and a treasury record. Early stage."
+    }
+  },
+  "coming_soon": [
+    {
+      "repo": "TaintGuard-MCP",
+      "title": "TaintGuard-MCP",
+      "text": "A security layer that sits between an AI agent and its tools, so that untrusted text cannot quietly give the agent orders.",
+      "note": "In progress. My final-year project."
+    }
+  ],
+  "extra_proof": [
+    {
+      "skill": "PyTorch",
+      "title": "Live model",
+      "url": "https://huggingface.co/spaces/Siddharth42/smart-mcq-solver/blob/main/app.py"
+    }
+  ],
+  "if_nothing_is_pinned": [
+    "aayam-drama-society",
+    "PlaceIITM-v2",
+    "dl-genai-project-26-t2"
+  ],
+  "hide": [
+    "aayam-web",
+    "first-contributions",
+    "portfolio",
+    "tds",
+    "tds-art",
+    "dependabot-ga2"
+  ]
+}
